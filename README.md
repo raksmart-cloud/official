@@ -20,6 +20,7 @@ RakSmart 是美国云基础设施与服务商（2011 年创立，总部加州圣
 
 | Date | Title |
 |---|---|
+| 2026-12-25 | [RAKsmart Double Holiday Sale Is Live & iOS App Now Available](docs/announcements/2026-12-25-double-holiday-sale-and-ios-app.md) |
 | 2026-12-15 | [Welcome to RAKsmart's official GitHub](docs/announcements/2026-12-15-welcome.md) |
 
 ---
